@@ -80,3 +80,51 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 .publications ol.bibliography li div.abstract.hidden.open { border-color: var(--global-text-color); }
 
 .publications ol.bibliography li .teaser { border-radius: 8px; box-shadow: 3px 3px 6px #888; height: 123px; width: 270px; margin-top: 5px; margin-left: 5px; margin-bottom: 5px; object-fit: cover; }
+
+/* ---------- Polish: venue badge colors, spacing, dark mode, mobile ---------- */
+
+/* Per-venue badge colors so the list reads at a glance. */
+.publications ol.bibliography li .abbr abbr.badge[data-venue="ICLR"]    { background-color: #0b4f6c; }
+.publications ol.bibliography li .abbr abbr.badge[data-venue="ICCV"]    { background-color: #6a1b4d; }
+.publications ol.bibliography li .abbr abbr.badge[data-venue="ICML"]    { background-color: #1b5e4a; }
+.publications ol.bibliography li .abbr abbr.badge[data-venue="NeurIPS"] { background-color: #7a3b12; }
+.publications ol.bibliography li .abbr abbr.badge[data-venue="ECCV"]    { background-color: #3f3d8f; }
+.publications ol.bibliography li .abbr abbr.badge[data-venue="TPAMI"]   { background-color: #8a2f2f; }
+.publications ol.bibliography li .abbr abbr.badge[data-venue="arXiv"]   { background-color: #5c6470; }
+
+/* Roomier list, softer teaser shadow. */
+.publications ol.bibliography li { margin-bottom: 1.25rem; }
+
+.publications ol.bibliography li .teaser {
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Year separators used a hard-coded light grey, invisible on light backgrounds. */
+.publications h2.year {
+  color: var(--global-text-color-light);
+  border-top: 1px solid var(--global-text-color-light);
+}
+
+/* Narrow screens: let the teaser scale instead of overflowing its 270px box. */
+@media (max-width: 480px) {
+  .publications ol.bibliography li .abbr { height: auto; }
+  .publications ol.bibliography li .teaser {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+  }
+  .publications ol.bibliography li .abbr abbr { position: static; display: inline-block; margin: 4px 0 8px; }
+}
+
+/* Footer meta line: timestamp + visitor badge on one baseline. */
+.site-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  color: var(--global-text-color-light);
+  margin-bottom: 0.25rem;
+}
+
+.site-meta .visitor-badge { height: 20px; width: auto; vertical-align: middle; }

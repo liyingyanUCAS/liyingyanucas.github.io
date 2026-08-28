@@ -99,6 +99,15 @@
 
       <br>
 
+      <p class="site-meta">
+        <small>Last updated: {{ site.time | date: "%b %-d, %Y" }}</small>
+        {% if site.visitor_badge %}
+        <img class="visitor-badge"
+             src="https://visitor-badge.laobi.icu/badge?page_id={{ site.visitor_badge_page_id }}&left_text=Visitors&left_color=%23555555&right_color=%230b4f6c"
+             alt="Visitor count" referrerpolicy="no-referrer" />
+        {% endif %}
+      </p>
+
       {% if site.enable_footnote %}
       <p><small>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
       {% endif %}

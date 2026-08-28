@@ -1,14 +1,15 @@
 # Basic Information 
 title: Yingyan Li (李颖彦）
-position: Ph.D. Student
-affiliation:  NLPR, Institute of Automation, Chinese Academy of Sciences (CASIA)
+position: Research Scientist
+affiliation: Xiaomi Robotics
+affiliation_link: https://robotics.xiaomi.com/
 email: liyingyan2021@ia.ac.cn
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Yingyan Li, Xiaomi Robotics, Vision-Language-Action, VLA, Embodied AI, End-to-End Autonomous Driving, World Model
+description: Yingyan Li is a Research Scientist at Xiaomi Robotics, working on vision-language-action models, embodied AI, and end-to-end autonomous driving.
+canonical: https://liyingyanucas.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -24,6 +25,13 @@ avatar: ./assets/img/avatar.jpg
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 
+# Visitor counter
+# Rendered as a badge in the footer via visitor-badge.laobi.icu (no account needed).
+# "page_id" is just the counter's key -- changing it resets the count to zero.
+# Set to false to remove the badge entirely.
+visitor_badge: true
+visitor_badge_page_id: liyingyanucas.github.io.homepage
+
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: true
@@ -35,10 +43,6 @@ auto_dark_mode: true
 # Font
 # You can use this option to choose between Serif or Sans Serif fonts.
 font: "Serif" # or "Sans Serif"
-
-# Google Analytics ID
-# Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
 
 # Use this project as a remote theme for GitHub Pages
 # See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
