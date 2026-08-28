@@ -5,6 +5,10 @@
 
 {% for link in site.data.publications.main %}
 
+{% if link.section %}
+<li class="pub-section"><h3>{{ link.section }}</h3></li>
+{% endif %}
+
 <li>
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">

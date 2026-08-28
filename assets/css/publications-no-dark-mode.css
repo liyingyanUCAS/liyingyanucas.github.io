@@ -121,3 +121,20 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 }
 
 .site-meta .visitor-badge { height: 20px; width: auto; vertical-align: middle; }
+
+/* Group headings inside the publication list. */
+.publications ol.bibliography li.pub-section {
+  min-height: 0;
+  margin: 2.25rem 0 1rem;
+  border-bottom: 1px solid var(--global-text-color-light);
+  padding-bottom: 0.35rem;
+}
+
+.publications ol.bibliography li.pub-section:first-child { margin-top: 0.5rem; }
+
+.publications ol.bibliography li.pub-section h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}

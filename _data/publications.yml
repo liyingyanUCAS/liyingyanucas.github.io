@@ -1,37 +1,13 @@
 main:
   - title: "Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories"
-    authors: Xiaomi Robotics Team (Jun Guo, Piaopiao Jin, Jason Li, Peiyan Li, <strong>Yingyan Li</strong>, Futeng Liu, Wanli Peng, Optimus Qin, Yifei Su, Nan Sun, Qiao Sun, Runze Suo, Heyun Wang, Yunhong Wang, Rujie Wu, Caoyu Xia, Lina Zhang, Jack Zhao, et al.)
+    section: First-Author and Core-Contributor Works
+    authors: Xiaomi Robotics Team (<strong>Yingyan Li</strong>, core contributor)
     conference_short: arXiv
     conference: arXiv preprint arXiv:2607.15330, 2026
     pdf: https://arxiv.org/abs/2607.15330
     code: https://github.com/XiaomiRobotics/Xiaomi-Robotics-1
     page: https://robotics.xiaomi.com/xiaomi-robotics-1.html
     image: ./assets/img/xiaomi_robotics_1.png
-
-  - title: "DynVLA: Learning World Dynamics for Action Reasoning in Autonomous Driving"
-    authors: Shuyao Shang, Bing Zhan, Yunfei Yan, Yuqi Wang, <strong>Yingyan Li</strong>, Yasong An, Xiaoman Wang, Jierui Liu, Lu Hou, Lue Fan, Zhaoxiang Zhang and Tieniu Tan
-    conference_short: ICML
-    conference: International Conference on Machine Learning (ICML), 2026
-    pdf: https://arxiv.org/abs/2603.11041
-    code: https://github.com/yaoyao-jpg/DynamicsVLA
-    page: https://yaoyao-jpg.github.io/dynvla/
-    image: ./assets/img/dynvla.png
-
-  - title: "UniVLA: Unified Vision-Language-Action Model"
-    authors: Yuqi Wang, Xinghang Li, Wenxuan Wang, Junbo Zhang, <strong>Yingyan Li</strong>, Yuntao Chen, Xinlong Wang and Zhaoxiang Zhang
-    conference_short: ICLR
-    conference: International Conference on Learning Representations (ICLR), 2026
-    pdf: https://arxiv.org/abs/2506.19850
-    code: https://github.com/baaivision/UniVLA
-    image: ./assets/img/univla.png
-
-  - title: "DriveDPO: Policy Learning via Safety DPO for End-to-End Autonomous Driving"
-    authors: Shuyao Shang, Yuntao Chen, Yuqi Wang, <strong>Yingyan Li</strong> and Zhaoxiang Zhang
-    conference_short: NeurIPS
-    conference: Conference on Neural Information Processing Systems (NeurIPS), 2025
-    pdf: https://arxiv.org/abs/2509.17940
-    page: https://neurips.cc/virtual/2025/poster/116932
-    image: ./assets/img/drivedpo.png
 
   - title: "DriveVLA-W0: World Models Amplify Data Scaling Law in Autonomous Driving"
     authors: <strong>Yingyan Li*</strong>, Shuyao Shang*, Weisong Liu*, Bing Zhan*, Haochen Wang*, Yuqi Wang, Yuntao Chen, Xiaoman Wang, Yasong An, Chufeng Tang, Lu Hou, Lue Fan† and Zhaoxiang Zhang†
@@ -51,7 +27,6 @@ main:
     #bibtex: https://bib.yliu.me/MICCAI23.txt
     image: ./assets/img/wote.png
     #notes: Early Accept
-
 
   - title: "Enhancing End-to-End Autonomous Driving with Latent World Model"
     authors: <strong>Yingyan Li</strong>, Lue Fan, Jiawei He, Yuqi Wang, Yuntao Chen, Zhaoxiang Zhang and Tieniu Tan
@@ -83,3 +58,37 @@ main:
     #bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
     #notes: Oral Presentation
     image: ./assets/img/dcd.jpg
+
+  - title: "DynVLA: Learning World Dynamics for Action Reasoning in Autonomous Driving"
+    section: Collaborations
+    authors: Shuyao Shang, Bing Zhan, Yunfei Yan, Yuqi Wang, <strong>Yingyan Li</strong>, Yasong An, Xiaoman Wang, Jierui Liu, Lu Hou, Lue Fan, Zhaoxiang Zhang and Tieniu Tan
+    conference_short: ICML
+    conference: International Conference on Machine Learning (ICML), 2026
+    pdf: https://arxiv.org/abs/2603.11041
+    code: https://github.com/yaoyao-jpg/DynamicsVLA
+    page: https://yaoyao-jpg.github.io/dynvla/
+    image: ./assets/img/dynvla.png
+
+  - title: "UniVLA: Unified Vision-Language-Action Model"
+    authors: Yuqi Wang, Xinghang Li, Wenxuan Wang, Junbo Zhang, <strong>Yingyan Li</strong>, Yuntao Chen, Xinlong Wang and Zhaoxiang Zhang
+    conference_short: ICLR
+    conference: International Conference on Learning Representations (ICLR), 2026
+    pdf: https://arxiv.org/abs/2506.19850
+    code: https://github.com/baaivision/UniVLA
+    image: ./assets/img/univla.png
+
+  - title: "Xiaomi OneVL: One-Step Latent Reasoning and Planning with Vision-Language Explanation"
+    authors: Jinghui Lu, Jiayi Guan, Zhijian Huang, Jinlong Li, Guang Li, Lingdong Kong, <strong>Yingyan Li</strong> and 43 others (Xiaomi)
+    conference_short: arXiv
+    conference: arXiv preprint arXiv:2604.18486, 2026
+    pdf: https://arxiv.org/abs/2604.18486
+    code: https://github.com/xiaomi-research/OneVL
+    image: ./assets/img/onevl.png
+
+  - title: "DriveDPO: Policy Learning via Safety DPO for End-to-End Autonomous Driving"
+    authors: Shuyao Shang, Yuntao Chen, Yuqi Wang, <strong>Yingyan Li</strong> and Zhaoxiang Zhang
+    conference_short: NeurIPS
+    conference: Conference on Neural Information Processing Systems (NeurIPS), 2025
+    pdf: https://arxiv.org/abs/2509.17940
+    page: https://neurips.cc/virtual/2025/poster/116932
+    image: ./assets/img/drivedpo.png
