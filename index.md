@@ -4,14 +4,19 @@ layout: homepage
 
 ## About Me
 
-I am currently a Research Scientist at **[Xiaomi Robotics](https://robotics.xiaomi.com/)**, where I work on scaling vision-language-action models for real-world robots. I received my Ph.D. from the NLPR, Institute of Automation, Chinese Academy of Sciences (CASIA), advised by Prof. [Zhaoxiang Zhang](https://zhaoxiangzhang.net/) and Prof. [Tieniu Tan](https://scholar.google.com/citations?user=W-FGd_UAAAAJ&hl=en). Before that, I received my Bachelor's degree in Computer Science from the University of Chinese Academy of Sciences (UCAS) in 2021, and interned at TuSimple, where I was advised by [Naiyan Wang](https://scholar.google.com/citations?user=yAWtq6QAAAAJ&hl=en). Please feel free to contact me at liyingyan2021@ia.ac.cn.
+I am currently a Research Scientist at **[Xiaomi Robotics](https://robotics.xiaomi.com/)**, supervised by Dr. [Tao Kong](https://www.taokong.org/), where I work on scaling vision-language-action models for real-world robots. I received my Ph.D. from the NLPR, Institute of Automation, Chinese Academy of Sciences (CASIA), advised by Prof. [Tieniu Tan](https://scholar.google.com/citations?user=W-FGd_UAAAAJ&hl=en) and Prof. [Zhaoxiang Zhang](https://zhaoxiangzhang.net/). Before that, I received my Bachelor's degree in Computer Science from the University of Chinese Academy of Sciences (UCAS) in 2021, and interned at TuSimple, where I was advised by [Naiyan Wang](https://scholar.google.com/citations?user=yAWtq6QAAAAJ&hl=en). Please feel free to contact me at liyingyan2021@ia.ac.cn.
+
+## Honors
+
+- **National Scholarship**, Ministry of Education of China, 2025  
+- **Beijing Outstanding Graduate**, 2021  
+- **UCAS Outstanding Graduate**, 2021
 
 ## Research Interests
 
 - **Vision-Language-Action Models**  
 - **Embodied AI and Robot Manipulation**  
-- **End-to-End Autonomous Driving**  
-- **World Models and 3D Perception**
+- **World Models**
 
 ## News
 - **[Jul. 2026]** **Xiaomi-Robotics-1** technical report released — a VLA foundation model trained on 100K+ hours of real-world trajectories.  
